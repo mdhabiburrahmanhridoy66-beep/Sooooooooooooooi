@@ -1,0 +1,7 @@
+{
+  "name": "Copy of NEO_CYPHER Terminal",
+  "description": "An encrypted-style hacker chat interface featuring a specialized AI persona for technical and 'darknet' operations.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
